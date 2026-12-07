@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
+  <title id="title">Rohan Bhardwaj — Software Engineer</title>
+  <desc id="description">A dark, technical banner highlighting backend systems, language runtimes, and developer tooling.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.58" stop-color="#101b30"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#2563eb" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#94a3b8" stroke-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="url(#background)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#grid)"/>
+  <ellipse cx="955" cy="155" rx="320" ry="260" fill="url(#glow)"/>
+  <path d="M0 318H1200" stroke="url(#accent)" stroke-opacity="0.6"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="72" y="84" fill="#7dd3fc" font-size="15" font-weight="700" letter-spacing="3">SOFTWARE ENGINEER</text>
+    <text x="68" y="157" fill="#f8fafc" font-size="55" font-weight="700" letter-spacing="-1.5">Rohan Bhardwaj</text>
+    <text x="72" y="198" fill="#cbd5e1" font-size="18">Backend systems · Language runtimes · Developer tooling</text>
+    <text x="72" y="236" fill="#94a3b8" font-size="16">Building the software that other software depends on.</text>
+    <rect x="72" y="270" width="77" height="30" rx="15" fill="#172554" stroke="#2563eb" stroke-opacity="0.65"/>
+    <text x="110.5" y="290" fill="#bfdbfe" font-size="13" text-anchor="middle" font-family="Consolas, monospace">C++</text>
+    <rect x="160" y="270" width="78" height="30" rx="15" fill="#172554" stroke="#2563eb" stroke-opacity="0.65"/>
+    <text x="199" y="290" fill="#bfdbfe" font-size="13" text-anchor="middle" font-family="Consolas, monospace">Rust</text>
+    <rect x="249" y="270" width="72" height="30" rx="15" fill="#172554" stroke="#2563eb" stroke-opacity="0.65"/>
+    <text x="285" y="290" fill="#bfdbfe" font-size="13" text-anchor="middle" font-family="Consolas, monospace">Go</text>
+    <rect x="332" y="270" width="112" height="30" rx="15" fill="#172554" stroke="#2563eb" stroke-opacity="0.65"/>
+    <text x="388" y="290" fill="#bfdbfe" font-size="13" text-anchor="middle" font-family="Consolas, monospace">TypeScript</text>
+  </g>
+
+  <g transform="translate(710 70)">
+    <rect width="420" height="208" rx="14" fill="#0b1020" stroke="#334155"/>
+    <path d="M0 42H420" stroke="#334155"/>
+    <circle cx="23" cy="21" r="5" fill="#fb7185"/>
+    <circle cx="42" cy="21" r="5" fill="#fbbf24"/>
+    <circle cx="61" cy="21" r="5" fill="#34d399"/>
+    <text x="210" y="25" fill="#64748b" font-size="12" text-anchor="middle" font-family="Consolas, monospace">runtime.cpp</text>
+    <g font-family="Consolas, monospace" font-size="14">
+      <text x="24" y="78" fill="#818cf8">fn</text>
+      <text x="45" y="78" fill="#e2e8f0"> evaluate(source) {</text>
+      <text x="44" y="108" fill="#38bdf8">let</text>
+      <text x="72" y="108" fill="#e2e8f0"> tokens = scan(source);</text>
+      <text x="44" y="138" fill="#38bdf8">let</text>
+      <text x="72" y="138" fill="#e2e8f0"> syntax = parse(tokens);</text>
+      <text x="44" y="168" fill="#818cf8">return</text>
+      <text x="94" y="168" fill="#a5f3fc"> interpret(syntax);</text>
+      <text x="24" y="194" fill="#e2e8f0">}</text>
+    </g>
+  </g>
+</svg>
