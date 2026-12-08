@@ -45,17 +45,26 @@
     <circle cx="23" cy="21" r="5" fill="#fb7185"/>
     <circle cx="42" cy="21" r="5" fill="#fbbf24"/>
     <circle cx="61" cy="21" r="5" fill="#34d399"/>
-    <text x="210" y="25" fill="#64748b" font-size="12" text-anchor="middle" font-family="Consolas, monospace">runtime.cpp</text>
-    <g font-family="Consolas, monospace" font-size="14">
-      <text x="24" y="78" fill="#818cf8">fn</text>
-      <text x="45" y="78" fill="#e2e8f0"> evaluate(source) {</text>
-      <text x="44" y="108" fill="#38bdf8">let</text>
-      <text x="72" y="108" fill="#e2e8f0"> tokens = scan(source);</text>
-      <text x="44" y="138" fill="#38bdf8">let</text>
-      <text x="72" y="138" fill="#e2e8f0"> syntax = parse(tokens);</text>
-      <text x="44" y="168" fill="#818cf8">return</text>
-      <text x="94" y="168" fill="#a5f3fc"> interpret(syntax);</text>
-      <text x="24" y="194" fill="#e2e8f0">}</text>
+    <text x="210" y="25" fill="#64748b" font-size="12" text-anchor="middle" font-family="Consolas, monospace">VOXA-CC · INTERPRETER FLOW</text>
+    <g font-family="Consolas, monospace" font-size="12" text-anchor="middle">
+      <rect x="22" y="61" width="92" height="34" rx="7" fill="#172554" stroke="#2563eb"/>
+      <text x="68" y="83" fill="#bfdbfe">Source</text>
+      <path d="M116 78H137" stroke="#64748b" stroke-width="2"/>
+      <path d="M137 78l-6-4v8z" fill="#64748b"/>
+      <rect x="142" y="61" width="92" height="34" rx="7" fill="#172554" stroke="#2563eb"/>
+      <text x="188" y="83" fill="#bfdbfe">Tokens</text>
+      <path d="M236 78H257" stroke="#64748b" stroke-width="2"/>
+      <path d="M257 78l-6-4v8z" fill="#64748b"/>
+      <rect x="262" y="61" width="92" height="34" rx="7" fill="#172554" stroke="#2563eb"/>
+      <text x="308" y="83" fill="#bfdbfe">AST</text>
+      <path d="M308 97V119H195V137" fill="none" stroke="#64748b" stroke-width="2"/>
+      <path d="M195 137l-4-7h8z" fill="#64748b"/>
+      <rect x="118" y="145" width="154" height="34" rx="7" fill="#172554" stroke="#2563eb"/>
+      <text x="195" y="167" fill="#bfdbfe">Interpreter</text>
+      <path d="M274 162H298" stroke="#64748b" stroke-width="2"/>
+      <path d="M298 162l-6-4v8z" fill="#64748b"/>
+      <rect x="303" y="145" width="94" height="34" rx="7" fill="#172554" stroke="#2563eb"/>
+      <text x="350" y="167" fill="#bfdbfe">Runtime</text>
     </g>
   </g>
 </svg>

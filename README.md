@@ -3,12 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rohan-bhardwaj-a-t"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://rohanbhardwaj-theprogrammer.github.io/RohanBhardwaj-Theprogrammer/assets/contact.html"><img src="https://img.shields.io/badge/Contact-1F6FEB?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact"></a>
-  <a href="https://github.com/RohanBhardwaj-Theprogrammer?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
+  <a href="https://www.linkedin.com/in/rohan-bhardwaj-a-t">LinkedIn</a> ·
+  <a href="https://rohanbhardwaj-theprogrammer.github.io/RohanBhardwaj-Theprogrammer/assets/contact.html">Contact</a> ·
+  <a href="https://github.com/RohanBhardwaj-Theprogrammer?tab=repositories">Repositories</a>
 </p>
 
 ---
+
+## About
 
 I'm a Computer Science and Engineering graduate interested in the mechanisms behind software: how source code becomes executable behavior, how developer tools manage native builds, how network protocols become application interfaces, and how threads communicate safely.
 
@@ -19,14 +21,11 @@ I explore these questions through working implementations in C++, Rust, Go and T
 
 **Open to software engineering opportunities** in backend, systems, language tooling and developer infrastructure. Based in Greater Noida, India.
 
-## 🚀 Selected engineering work
+## Selected engineering work
 
 ### 01 · [Voxa-CC — Programming language & AST interpreter](https://github.com/gyx-language-collection/voxa-ast-v-cc)
 
-![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Language runtime](https://img.shields.io/badge/Language-runtime-6f42c1?style=flat-square)
-![WebAssembly](https://img.shields.io/badge/WebAssembly-EF7B4D?style=flat-square&logo=webassembly&logoColor=white)
-![Pre-alpha](https://img.shields.io/badge/Status-pre--alpha-f0ad4e?style=flat-square)
+`C++23` · `Language design` · `Runtime` · `WebAssembly` · **Active development · Pre-alpha**
 
 Voxa is an experimental, dynamically typed language inspired by Lox and JavaScript. I'm developing its execution model through a hand-written interpreter that evaluates an abstract syntax tree rather than generating native machine code.
 
@@ -45,10 +44,7 @@ Current development also explores operator overloading for objects and classes. 
 
 ### 02 · [ion — Native C/C++ build system](https://github.com/RohanBhardwaj-Theprogrammer/ion)
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![CLI](https://img.shields.io/badge/CLI-334155?style=flat-square)
-![Build tooling](https://img.shields.io/badge/Build-tooling-1F6FEB?style=flat-square)
+`Rust` · `C/C++` · `CLI` · `Build tooling`
 
 A Cargo-inspired build tool aimed at simplifying native development workflows across Windows and Linux.
 
@@ -60,10 +56,7 @@ The motivation is to reduce repetitive build setup while retaining control over 
 
 ### 03 · [HTTP/1.1 server — From raw TCP](https://github.com/RohanBhardwaj-Theprogrammer/ubiquitous-octo-train)
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-475569?style=flat-square)
-![HTTP](https://img.shields.io/badge/HTTP-1F6FEB?style=flat-square)
-![Backend](https://img.shields.io/badge/Backend-334155?style=flat-square)
+`Rust` · `TCP/IP` · `HTTP` · `Backend`
 
 A minimal HTTP server implemented with the Rust standard library, without a web framework or external runtime dependencies.
 
@@ -75,9 +68,7 @@ This is a deliberately small, single-threaded learning implementation, not a pro
 
 ### 04 · [Cpp-Channels — Inter-thread communication](https://github.com/RohanBhardwaj-Theprogrammer/Cpp-Channels)
 
-![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Concurrency](https://img.shields.io/badge/Concurrency-6f42c1?style=flat-square)
-![Synchronization](https://img.shields.io/badge/Synchronization-334155?style=flat-square)
+`C++20` · `Concurrency` · `Synchronization`
 
 A reusable typed message-passing abstraction inspired by channels in Go and Rust. The library separates transmitting and receiving interfaces and encapsulates mutex and condition-variable synchronization behind message APIs.
 
@@ -85,10 +76,7 @@ The project explores producer–consumer communication, message ownership and ch
 
 ### 05 · [DeepResearch — Local-model research pipeline](https://github.com/RohanBhardwaj-Theprogrammer/Deep-Research-Agent)
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![LM Studio](https://img.shields.io/badge/LM-Studio-7c3aed?style=flat-square)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+`Node.js` · `Express` · `LM Studio` · `MongoDB`
 
 A backend application that decomposes questions, retrieves web sources, summarizes documents using a locally hosted language model and synthesizes research reports with citation markers.
 
@@ -104,24 +92,7 @@ The application exposes an HTTP API for research runs and stores their documents
 
 </details>
 
-## 🛠️ Technical focus
-
-<p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Playwright-45BA4B?style=flat-square&logo=playwright&logoColor=white" alt="Playwright">
-</p>
+## Technical focus
 
 **Programming languages:** `C++` · `Rust` · `Go` · `C` · `TypeScript` · `JavaScript` · `SQL`
 
@@ -136,32 +107,39 @@ Java, Python, HTML, CSS, AWS fundamentals, operating systems, computer networks,
 
 </details>
 
-## 📈 GitHub activity
+## Education & Technical Training
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RohanBhardwaj-Theprogrammer&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub statistics">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RohanBhardwaj-Theprogrammer&theme=tokyonight&hide_border=true" width="48%" alt="GitHub contribution streak">
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RohanBhardwaj-Theprogrammer&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used programming languages">
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=RohanBhardwaj-Theprogrammer&theme=tokyonight&no-frame=true&row=1&column=7" alt="GitHub trophies">
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RohanBhardwaj-Theprogrammer&theme=tokyo-night&hide_border=true" alt="GitHub activity graph">
-</p>
+**Bachelor of Technology — Computer Science & Engineering**<br>
+GL Bajaj Institute of Technology and Management<br>
+Greater Noida, India | 2022–2026
 
-## 🎓 Education & credentials
+### Networking & Security
 
-**B.Tech — Computer Science & Engineering**<br>
-GL Bajaj Institute of Technology and Management, Greater Noida · 2022–2026
+Completed Cisco Networking Academy coursework:
 
-- AWS Academy Graduate — Cloud Foundations and Machine Learning Foundations.
-- IBM SkillsBuild — Agile Explorer.
+- CCNA: Introduction to Networks
+- CCNA: Switching, Routing, and Wireless Essentials
+- CCNA: Enterprise Networking, Security, and Automation
+- Introduction to Cybersecurity
+
+### Cloud Computing
+
+- AWS Academy Graduate — Cloud Foundations
 
 <details>
-<summary><strong>🏆 Achievements & community involvement</strong></summary>
+<summary>Additional training and credentials</summary>
+
+- AWS Academy Graduate — Machine Learning Foundations
+- Cisco — Python Essentials 1
+- Cisco — Python Essentials 2
+- IBM SkillsBuild — Agile Explorer
+
+</details>
+
+[View digital credentials on Credly](https://www.credly.com/users/rohan-bhardwaj.dbe32a77)
+
+<details>
+<summary><strong>Achievements & community involvement</strong></summary>
 
 - Amazon ML Challenge — Top 50 among 10,000+ participants.
 - Gamtradathon — Winner, Unique Game Idea.
@@ -170,16 +148,6 @@ GL Bajaj Institute of Technology and Management, Greater Noida · 2022–2026
 
 </details>
 
-## 🤝 Let's connect
+## Let's connect
 
-I'm interested in teams working on backend systems, programming languages, developer platforms and infrastructure. If you're building in these areas, I'd be glad to discuss the work, implementation details or engineering opportunities.
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/rohan-bhardwaj-a-t">LinkedIn</a> ·
-  <a href="https://rohanbhardwaj-theprogrammer.github.io/RohanBhardwaj-Theprogrammer/assets/contact.html">Contact page</a> ·
-  <a href="https://github.com/RohanBhardwaj-Theprogrammer?tab=repositories">All repositories</a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,50:161B22,100:0D1117&height=100&section=footer" width="100%" alt="">
-</p>
+I'm interested in teams working on backend systems, programming languages, developer platforms and infrastructure. If you're building in these areas, I'd be glad to discuss the work, implementation details or engineering opportunities. You can reach me on [LinkedIn](https://www.linkedin.com/in/rohan-bhardwaj-a-t) or through my [contact page](https://rohanbhardwaj-theprogrammer.github.io/RohanBhardwaj-Theprogrammer/assets/contact.html).
